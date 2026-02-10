@@ -4,7 +4,7 @@ import Content from './Content';
 
 function App() {
   const userSurname = "Lauredeyn Aquino"; // Change as needed
-  const subjectCode = "CPEITEL"; // Change as needed
+  const subjectCode = "C-PEITEL3"; // Change as needed
 
   return (
     <div style={{
